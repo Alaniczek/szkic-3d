@@ -1,0 +1,15 @@
+# wygenerowane (odtwarzalne skryptami)
+podglady/
+*.stl
+
+# robocze kopie skryptow w katalogu projektu - wersja wlasciwa jest w skill/szkic-3d/scripts
+/*.ps1
+/*.py
+
+# ustawienia lokalne Claude Code
+.claude/*
+!.claude/launch.json
+
+# smieci
+__pycache__/
+modele/_*.scad
